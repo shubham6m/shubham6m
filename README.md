@@ -10,7 +10,7 @@
 - 📫 How to reach me **shubhammishra6m@gmail.com**
 
 - ⚡ Fun fact **I am intrested photographer😁**
-- *You can check some from here: * <a href="https://instagram.com/photo__bazaar" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/128/3661/3661391.png" alt="shubham6m" height="40" width="40" /></a>
+- *You can check some from here:* <a href="https://instagram.com/photo__bazaar" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/128/3661/3661391.png" alt="shubham6m" height="40" width="40" /></a>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/shubham6m" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/128/3536/3536569.png" alt="shubham6m" height="40" width="40" /></a>
