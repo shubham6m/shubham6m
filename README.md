@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently focusing on **Fullstack development**
 
-- 💬 Ask me anything about **HTML, CSS &JavaScript**
+- 💬 Ask me anything about **Development**
 
 - 📫 How to reach me **shubhammishra6m@gmail.com**
 
